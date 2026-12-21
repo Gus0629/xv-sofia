@@ -113,6 +113,11 @@ h1 span { display: block; }
 .detalles h2 { margin-bottom: 14px; }
 .detalles p { max-width: 34ch; margin: auto; }
 
+.detalles .ropa { margin-top: 34px; }
+.ropa img { width: 84px; height: 92px; object-fit: contain; margin: 0 auto 10px; }
+.ropa img[src$="traje.svg"] { height: 108px; }
+.ropa h3 { font: 500 26px/1.25 var(--serif); color: var(--vino); }
+
 /* Galería */
 .galeria { padding-inline: 0; background: var(--rosa); }
 .fotos { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 40px 11vw 10px; scrollbar-width: none; }

@@ -14,7 +14,10 @@ const DATOS = {
   ],
 
   vestimenta: "Formal",
-  vestimentaNota: "Niñas: vestido. Niños: pantalón y saco.",
+  vestimentaDetalle: [
+    { quien: "Niñas", ropa: "Vestido", icono: "img/icono_vestido.webp" },
+    { quien: "Niños", ropa: "Pantalón y saco", icono: "img/icono_traje.svg" },
+  ],
   regalos: [],                    // ejemplo [{ nombre: "Liverpool", enlace: "https://..." }]
   regalosNota: "",
   fotos: [],                      // ejemplo ["fotos/1.jpg", "fotos/2.jpg"]
