@@ -5,16 +5,16 @@ const DATOS = {
   hora: "",                       // hora de inicio en formato 24 h, ejemplo "18:00"
   mensaje: "Hay momentos que solo se viven una vez, y quiero vivir este contigo.",
 
-  padres: ["Nombre de mi papá", "Nombre de mi mamá"],                     // ejemplo ["Nombre del papá", "Nombre de la mamá"]
-  padrinos: ["Nombres de mis padrinos"],
+  padres: ["Gustavo Ramos Rodríguez", "Patricia Rodríguez Flores"],
+  padrinos: ["Mauricio García", "Yennise Ramírez"],
 
   itinerario: [
-    { titulo: "Ceremonia", hora: "", lugar: "", direccion: "", mapa: "" },
-    { titulo: "Recepción", hora: "", lugar: "", direccion: "", mapa: "" },
+    { titulo: "Ceremonia", hora: "", lugar: "Iglesia de la Concordia", direccion: "", mapa: "" },
+    { titulo: "Recepción", hora: "19:00", lugar: "Salón Imperial", direccion: "", mapa: "" },
   ],
 
-  vestimenta: "",                 // ejemplo "Formal"
-  vestimentaNota: "",
+  vestimenta: "Formal",
+  vestimentaNota: "Niñas: vestido. Niños: pantalón y saco.",
   regalos: [],                    // ejemplo [{ nombre: "Liverpool", enlace: "https://..." }]
   regalosNota: "",
   fotos: [],                      // ejemplo ["fotos/1.jpg", "fotos/2.jpg"]
