@@ -84,8 +84,8 @@ for (const e of DATOS.itinerario) {
     e.mapa && enlace("Ver mapa", e.mapa)));
 }
 $("vestimenta").append(parrafo(DATOS.vestimenta || POR_CONFIRMAR),
-  ...DATOS.vestimentaDetalle.map((v) => crear("div", { className: "ropa" },
-    crear("img", { src: v.icono, alt: "" }), crear("h3", { textContent: v.quien }), parrafo(v.ropa))));
+  crear("div", { className: "ropas" }, ...DATOS.vestimentaDetalle.map((v) => crear("div", { className: "ropa" },
+    crear("img", { src: v.icono, alt: "" }), crear("h3", { textContent: v.quien }), parrafo(v.ropa)))));
 $("regalos").append(
   parrafo(DATOS.regalosNota || (DATOS.regalos.length ? "" : POR_CONFIRMAR)) || "",
   ...DATOS.regalos.map((r) => enlace(r.nombre, r.enlace)));

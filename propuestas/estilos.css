@@ -144,9 +144,8 @@ h1 span { display: block; }
 [data-tema=c] .detalles .ramo { display: none; }
 [data-tema=c] .detalles article { background: var(--claro); border-radius: var(--radio); padding: 48px 22px; box-shadow: 0 10px 30px rgb(120 60 56 / .14); }
 
-.detalles .ropa { margin-top: 34px; }
-.ropa img { width: 84px; height: 92px; object-fit: contain; margin: 0 auto 10px; }
-.ropa img[src$="traje.svg"] { height: 108px; }
+.ropas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; max-width: 340px; margin: 32px auto 0; }
+.ropa img { width: 84px; height: 108px; object-fit: contain; object-position: bottom; margin: 0 auto 12px; }
 .ropa h3 { font: 400 30px/1.25 var(--titulo); color: var(--vino); }
 [data-tema=b] .ropa h3 { font-size: 25px; }
 
