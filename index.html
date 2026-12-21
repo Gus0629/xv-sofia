@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis XV años · Sofía Valeria</title>
+<meta name="claude:search" content="Invitación web de XV años. Un sobre rosa se abre con video y da paso a una página que se desliza, con cuenta regresiva, itinerario, detalles y confirmación de asistencia. Tonos crema, rosa y vino.">
+<meta name="description" content="20 de febrero de 2027. Toca el sobre para abrir tu invitación.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b99c89">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mis XV años · Sofía Valeria">
+<meta property="og:description" content="Tienes una invitación. Toca para abrirla.">
+<meta property="og:image" content="https://gus0629.github.io/xv-sofia/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<noscript><style>#sobre { display: none; }</style></noscript>
+</head>
+<body>
+
+<button id="sobre" type="button" aria-label="Abrir la invitación de Sofía Valeria">
+  <span class="escena">
+    <img src="sobre.jpg" alt="">
+    <video id="video" src="apertura.mp4" playsinline preload="metadata" disablepictureinpicture></video>
+    <span class="aviso" id="aviso">Toca el sobre para abrir</span>
+  </span>
+</button>
+
+<main id="invitacion">
+  <header class="portada">
+    <img class="esquina arriba" src="img/esquina_floral.webp" alt="">
+    <img class="esquina abajo" src="img/esquina_floral.webp" alt="">
+    <div class="petalos" aria-hidden="true"></div>
+    <div class="titular">
+      <img class="monograma" src="img/monograma_sv.webp" width="420" height="467" alt="Monograma SV">
+      <p class="xv">Mis XV años</p>
+      <h1><span>Sofía</span> <span>Valeria</span></h1>
+      <p class="apellidos">Ramos Rodríguez</p>
+      <p class="fecha" id="fecha">20 de febrero de 2027</p>
+    </div>
+    <a class="desliza" href="#cuenta">Desliza<i></i></a>
+  </header>
+
+  <section id="cuenta" class="banda">
+    <h2 class="sr">Cuenta regresiva</h2>
+    <p class="banda-texto aparece">Faltan</p>
+    <div class="reloj aparece" id="reloj"></div>
+  </section>
+
+  <section class="mensaje">
+    <p class="frase aparece" id="mensaje"></p>
+    <img class="divisor aparece" src="img/divisor_rosa.webp" alt="">
+    <div id="familia"></div>
+  </section>
+
+  <section class="itinerario">
+    <h2 class="aparece">Itinerario</h2>
+    <div class="linea" id="linea">
+      <span class="hilo" aria-hidden="true"><i id="hilo"></i></span>
+      <ol id="itinerario"></ol>
+    </div>
+  </section>
+
+  <section class="detalles">
+    <article class="aparece">
+      <img src="img/icono_vestido.webp" alt="">
+      <h2>Código de vestimenta</h2>
+      <div id="vestimenta"></div>
+    </article>
+    <img class="divisor aparece" src="img/divisor_mono.webp" alt="">
+    <article class="aparece">
+      <img src="img/icono_regalo.webp" alt="">
+      <h2>Mesa de regalos</h2>
+      <div id="regalos"></div>
+    </article>
+  </section>
+
+  <section class="galeria" id="galeria" hidden>
+    <h2 class="aparece">Galería</h2>
+    <div class="fotos" id="fotos" tabindex="0" aria-label="Fotos, desliza a los lados"></div>
+  </section>
+
+  <section class="confirmar" id="confirmar">
+    <img class="sello aparece" src="img/sello_sv.webp" alt="">
+    <h2 class="aparece">Confirma tu asistencia</h2>
+    <div id="pase" class="aparece" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <img class="aparece" src="img/floral_doble.webp" alt="">
+    <p class="firma">Sofía Valeria</p>
+    <p>Te espero con mucho cariño</p>
+  </footer>
+</main>
+
+<script src="datos.js"></script>
+<script src="invitacion.js"></script>
+</body>
+</html>
