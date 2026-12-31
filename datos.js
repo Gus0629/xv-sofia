@@ -6,7 +6,7 @@ const DATOS = {
   mensaje: "Hay momentos que solo se viven una vez, y quiero vivir este contigo.",
 
   padres: ["Gustavo Ramos Rodríguez", "Patricia Rodríguez Flores"],
-  padrinos: ["Mauricio García Ballinas", "Yenisse Ramírez Reyes"],
+  padrinos: ["Mauricio García Ballinas", "Yenise Ramírez Reyes"],
 
   itinerario: [
     { titulo: "Ceremonia", hora: "", lugar: "Iglesia de la Concordia", direccion: "", mapa: "" },
