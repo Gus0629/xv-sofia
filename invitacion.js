@@ -16,25 +16,60 @@ $("invitacion").inert = true;
 history.scrollRestoration = "manual";
 scrollTo(0, 0);
 
+// La SV de la portada empieza justo encima de la SV con la que termina el video y de ahí se mueve a su lugar.
+// SV: centro y ancho de esas iniciales en el último cuadro; si se cambia un video, hay que volver a medirlas.
+const VIDEOS = {
+  vertical: { src: "apertura.mp4?v=12", ancho: 720, alto: 1280, sv: { x: 359.5, y: 463, ancho: 127 }, duracion: 2600, espera: .4 },
+  horizontal: { src: "apertura-ancha.mp4?v=14", ancho: 1920, alto: 1080, sv: { x: 960.2, y: 445.7, ancho: 215.6 }, duracion: 2000, espera: .32 },
+};
+const pantallaAncha = matchMedia("(min-aspect-ratio: 1/1)");   // la misma condición que usa la imagen del sobre
+let version;
+function continuarMonograma() {
+  const m = document.querySelector(".monograma");
+  if (video.duration - video.currentTime > .5 || !m.offsetWidth) return;
+  const { sv } = version;
+  const c = video.getBoundingClientRect();
+  const zoom = Math.max(c.width / version.ancho, c.height / version.alto);
+  m.style.transition = "none";
+  const r = m.getBoundingClientRect();
+  const x = c.left + c.width / 2 + (sv.x - version.ancho / 2) * zoom - (r.left + r.width / 2);
+  const y = c.top + c.height / 2 + (sv.y - version.alto / 2) * zoom - (r.top + r.height / 2);
+  const inicio = `translate(${x}px, ${y}px) scale(${sv.ancho * zoom / r.width})`;
+  m.animate([
+    { transform: inicio, easing: "linear" },
+    { transform: inicio, offset: version.espera, easing: "cubic-bezier(.45, 0, .15, 1)" },
+    { transform: "none" },
+  ], { duration: version.duracion, fill: "backwards" });
+}
+
 function entrar() {
   if (estado === "dentro") return;
   estado = "dentro";
   clearTimeout(vigia);
   cuerpo.classList.remove("cerrado");
   cuerpo.classList.add("abierto");
+  if (!sinMovimiento) continuarMonograma();
   $("invitacion").inert = false;
-  document.querySelector("meta[name=theme-color]").content = "#f4ece0";
+  document.querySelector("meta[name=theme-color]").content = "#f7dfd1";
   setTimeout(() => { video.pause(); $("sobre").remove(); }, 1300);
 }
 // El video se descarga mientras se ve el sobre, para que al tocarlo arranque al instante.
 // Si se toca antes de que termine, se reproduce directo de internet.
-const descarga = new AbortController();
-if (!sinMovimiento) {
-  fetch(video.getAttribute("src"), { signal: descarga.signal })
+let descarga;
+function prepararVideo() {
+  if (estado !== "cerrado" || sinMovimiento) return;
+  descarga?.abort();
+  descarga = new AbortController();
+  version = VIDEOS[pantallaAncha.matches ? "horizontal" : "vertical"];
+  const esta = version;
+  video.src = version.src;
+  fetch(version.src, { signal: descarga.signal })
     .then((r) => { if (!r.ok) throw r.status; return r.blob(); })
-    .then((b) => { if (estado === "cerrado") { video.src = URL.createObjectURL(b); video.load(); } })
+    .then((b) => { if (estado === "cerrado" && version === esta) { video.src = URL.createObjectURL(b); video.load(); } })
     .catch(() => {});
 }
+prepararVideo();
+pantallaAncha.addEventListener("change", prepararVideo);   // si giran el teléfono antes de abrir
 // Si el video no arranca o se queda detenido, se entra de todos modos
 function vigilar() {
   clearTimeout(vigia);
@@ -43,7 +78,7 @@ function vigilar() {
 $("sobre").addEventListener("click", () => {
   if (estado !== "cerrado") return;
   estado = "abriendo";
-  descarga.abort();
+  descarga?.abort();
   if (sinMovimiento) return entrar();
   $("aviso").textContent = "Abriendo…";
   vigilar();
@@ -73,7 +108,7 @@ for (const [titulo, nombres] of [["En compañía de mis padres", DATOS.padres], 
       ...nombres.map((n) => crear("strong", { textContent: n }))));
   }
 }
-if (!$("familia").children.length) document.querySelector(".mensaje .divisor").remove();
+if (!$("familia").children.length) document.querySelector(".familia").remove();
 
 for (const e of DATOS.itinerario) {
   $("itinerario").append(crear("li", { className: "aparece" },
@@ -120,17 +155,6 @@ const vistos = new IntersectionObserver((es) => es.forEach((e) => {
 }), { rootMargin: "0px 0px -8% 0px" });
 document.querySelectorAll(".aparece").forEach((el) => vistos.observe(el));
 
-if (!sinMovimiento) {
-  for (let i = 0; i < 5; i++) {
-    const p = crear("img", { src: "img/petalo.webp", alt: "" });
-    p.style.cssText = `left:${8 + i * 20}%;width:${14 + (i * 5) % 12}px;--x:${(i % 2 ? -1 : 1) * (30 + i * 9)}px;`
-      + `--g:${200 + i * 70}deg;animation-duration:${11 + (i * 3) % 8}s;animation-delay:${i * 1.7}s`;
-    document.querySelector(".petalos").append(p);
-  }
-  // Los pétalos se detienen al salir de la portada, para no gastar batería
-  new IntersectionObserver(([e]) => document.querySelector(".petalos").classList.toggle("quietos", !e.isIntersecting))
-    .observe(document.querySelector(".portada"));
-}
 let pendiente = false;
 function mover() {
   pendiente = false;

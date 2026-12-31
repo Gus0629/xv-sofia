@@ -20,7 +20,7 @@ const DATOS = {
   ],
   regalos: [],                    // ejemplo [{ nombre: "Liverpool", enlace: "https://..." }]
   regalosNota: "",
-  fotos: [],                      // ejemplo ["fotos/1.jpg", "fotos/2.jpg"]
+  fotos: ["img/foto-0001.webp", "img/foto-0714.webp", "img/foto-0417.webp"],   // las de la galería
 
   // Dirección de la tabla de boletos (termina en /exec). Ver boletos/LEEME.md
   boletos: "",
