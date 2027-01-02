@@ -322,10 +322,10 @@ footer { padding-block: 48px 56px; }
 @media (min-width: 760px) {
   :root section.banda, :root[data-color] section.banda { padding-block: 22vw; background-size: 100% auto, 100% auto, cover; }
 }
-/* padres y padrinos, variante 1: una flor sobre la punta del arco, por fuera */
-.familia { padding-top: 130px; }
-.familia > div { position: relative; }
-.familia > div::before { content: ""; position: absolute; left: 50%; translate: -50% 0; bottom: calc(100% + 18px); width: 170px; aspect-ratio: 800 / 278; background: url(img/flor-cima.webp) center bottom / contain no-repeat; pointer-events: none; }
+/* padres y padrinos: acuarela, sin marco ni flor */
+.familia { padding-block: 0; background: url(img/acuarela-papas.webp) center / 100% 100% no-repeat; }
+:root .familia > div { border: 0; outline: 0; border-radius: 0; padding: 76px 22px 72px; }
+@media (min-width: 760px) { .familia { background-size: min(640px, 100%) 100%; } }
 /* frase bajo el monograma, en tres tamaños */
 :root .mensaje .frase { max-width: 27ch; line-height: 1.65; }
 .frase span { display: block; text-wrap: balance; }
