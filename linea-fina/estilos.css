@@ -312,7 +312,7 @@ footer { padding-block: 48px 56px; }
 .confirmar > .flor { width: min(55vw, 360px); }
 
 /* portada: un diseño distinto por esquina, del mismo tamaño */
-:root .portada .flor.ai { width: min(34vw, 240px); max-width: none; aspect-ratio: 700 / 662; background: url(img/flor-esq-sup-v2.webp) left top / contain no-repeat; }
+:root .portada .flor.ai { width: min(34vw, 240px); max-width: none; aspect-ratio: 694 / 683; background: url(img/flor-esq-sup-3.webp) left top / contain no-repeat; }
 :root .portada .flor.bd { width: min(34vw, 240px); max-width: none; aspect-ratio: 700 / 662; rotate: none; background: url(img/flor-esq-inf.webp) right bottom / contain no-repeat; }
 /* confirmación: una sola flor pequeña, sin tallo */
 :root .confirmar > .flor.ai { width: min(38vw, 250px); aspect-ratio: 800 / 728; background: url(img/flor-confirmar.webp) left top / contain no-repeat; }
