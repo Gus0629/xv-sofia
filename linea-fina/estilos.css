@@ -344,6 +344,6 @@ footer { padding-block: 48px 56px; }
 .linea .destacado { font: italic 600 1.85rem/1.2 "Cormorant Garamond", Georgia, serif; color: var(--vino); margin-top: 6px; }
 /* sin título de sección: Ceremonia y Recepción son lo principal de cada tarjeta */
 :root .linea { margin-top: 0; }
-:root .linea h3 { font-size: 60px; line-height: 1.1; margin-bottom: 2px; -webkit-text-stroke: .5px currentColor; }
+:root .linea h3 { font-size: clamp(36px, 10vw, 46px); line-height: 1.1; margin-bottom: 2px; }
 /* "Faltan" más grande */
-:root .banda-texto { font-size: 76px; line-height: 1.15; }
+:root .banda-texto { font-size: clamp(44px, 12.5vw, 60px); line-height: 1.15; }
