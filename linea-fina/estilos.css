@@ -336,3 +336,6 @@ footer { padding-block: 48px 56px; }
 :root section.confirmar { padding-top: calc(min(38vw, 250px) * .91 - 6px); }
 /* frase primero y monograma después; foto recortada hacia la cara */
 .mensaje .medallon { margin: 34px auto 0; }
+/* frase que conecta, debajo de los padrinos */
+:root .familia > div { padding-bottom: 26px; }
+.familia > .invita { max-width: 340px; margin: 0 auto; padding: 0 22px 64px; font-family: var(--titulo); font-size: 1.7rem; line-height: 1.35; text-align: center; text-wrap: balance; color: var(--vino); }
