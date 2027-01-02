@@ -14,7 +14,7 @@ const DATOS = {
 
   itinerario: [
     { titulo: "Ceremonia", hora: "19:00", lugar: "Iglesia Santa María de Guadalupe", destacado: "La Concordia", direccion: "", mapa: "" },
-    { titulo: "Recepción", hora: "20:30", desde: true, lugar: "Salón Imperial", direccion: "", mapa: "" },
+    { titulo: "Recepción", hora: "20:30", desde: true, lugar: "", destacado: "Salón Imperial", direccion: "", mapa: "" },
   ],
 
   vestimenta: "Formal",
