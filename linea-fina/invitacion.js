@@ -116,9 +116,10 @@ if (!$("familia").children.length) document.querySelector(".familia").remove();
 
 for (const e of DATOS.itinerario) {
   $("itinerario").append(crear("li", { className: "aparece" },
-    parrafo(hora12(e.hora), "hora"),
+    parrafo((e.desde ? "A partir de las " : "") + hora12(e.hora), "hora"),
     crear("h3", { textContent: e.titulo }),
     parrafo(e.lugar || "Lugar por confirmar"),
+    parrafo(e.destacado, "destacado"),
     parrafo(e.direccion),
     e.mapa && enlace("Ver mapa", e.mapa)));
 }
