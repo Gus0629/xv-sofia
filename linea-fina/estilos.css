@@ -334,3 +334,6 @@ footer { padding-block: 48px 56px; }
 .frase span:nth-of-type(3) { font-size: .88em; }
 /* confirmación: título pegado a la flor */
 :root section.confirmar { padding-top: calc(min(38vw, 250px) * .91 - 6px); }
+/* frase primero y monograma después; primera foto un poco más arriba */
+.mensaje .medallon { margin: 34px auto 0; }
+.mensaje > img { object-position: 60% 55%; }
