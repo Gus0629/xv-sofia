@@ -90,7 +90,9 @@ video.addEventListener("ended", entrar);
 
 /* ---------- Contenido ---------- */
 const dia = new Date(`${DATOS.fecha}T${DATOS.hora || "00:00"}:00`);
-$("fecha").textContent = dia.toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" });
+$("dia-semana").textContent = dia.toLocaleDateString("es-MX", { weekday: "long" });
+$("fecha").textContent = dia.toLocaleDateString("es-MX", { day: "numeric", month: "long" });
+$("anio").textContent = dia.getFullYear();
 $("mensaje").textContent = DATOS.mensaje;
 
 const hora12 = (h) => {
