@@ -49,7 +49,7 @@ section > * { position: relative; }
 .titular { position: relative; z-index: 1; }
 .monograma { width: 104px; margin: 0 auto 30px; }
 .xv, .apellidos { font-family: var(--marca); letter-spacing: .16em; text-transform: uppercase; font-size: 17px; line-height: 1.5; }
-.xv { font-family: "Cinzel", Georgia, serif; font-weight: 500; font-size: 20px; letter-spacing: .14em; }
+.xv { font-family: "Bodoni Moda", Georgia, serif; font-weight: 500; font-size: 22px; letter-spacing: .14em; }
 h1 { font: 400 clamp(66px, 19.5vw, 120px)/1 var(--titulo); color: var(--vino); margin: 22px 0 18px; }
 h1 span { display: block; }
 :root h1 { color: var(--nombre); }
@@ -82,7 +82,8 @@ h1 span { display: block; }
 :root .portada .ai { width: 40vw; }
 :root .portada .bd { width: 35vw; }
 :root .portada .monograma { width: 78px; margin-bottom: 16px; }
-:root .portada h1 { font-size: clamp(60px, 17.5vw, 120px); margin: 14px 0 12px; }
+:root .portada h1 { font-size: clamp(60px, 17.5vw, 120px); margin: 34px 0 0; }
+:root .portada .apellidos { margin-top: -2px; }
 @media (max-height: 700px) and (max-aspect-ratio: 1) { :root .portada .monograma { width: 56px; margin-bottom: 8px; } }
 @media (max-height: 540px) and (max-aspect-ratio: 1) { :root .portada .monograma { display: none; } }
 @media (min-width: 760px) and (min-aspect-ratio: 6/5) {
