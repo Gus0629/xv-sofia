@@ -332,3 +332,5 @@ footer { padding-block: 48px 56px; }
 .frase span:nth-of-type(1) { font-size: .88em; }
 .frase span:nth-of-type(2) { font-family: var(--titulo); font-size: 1.75em; line-height: 1.25; margin: .55em 0 .4em; }
 .frase span:nth-of-type(3) { font-size: .88em; }
+/* confirmación: título pegado a la flor */
+:root section.confirmar { padding-top: calc(min(38vw, 250px) * .91 - 6px); }
