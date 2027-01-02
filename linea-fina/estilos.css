@@ -318,7 +318,7 @@ footer { padding-block: 48px 56px; }
 :root .confirmar > .flor.ai { width: min(38vw, 250px); aspect-ratio: 800 / 728; background: url(img/flor-confirmar.webp) left top / contain no-repeat; }
 /* cuenta regresiva: pocas flores, sin tallos */
 .banda .flor { display: none; }
-:root section.banda, :root[data-color] section.banda { padding-block: 130px 130px; background: url(img/flor-arriba.webp?t=2) center top / 108% auto no-repeat, url(img/flor-abajo.webp?t=2) center bottom / 108% auto no-repeat, var(--papel) var(--fondo) center / cover; }
+:root section.banda, :root[data-color] section.banda { padding-block: 130px 130px; background: url(img/flor-arriba.webp?t=3) center top / 108% auto no-repeat, url(img/flor-abajo.webp?t=3) center bottom / 108% auto no-repeat, var(--papel) var(--fondo) center / cover; }
 @media (min-width: 760px) {
   :root section.banda, :root[data-color] section.banda { padding-block: 22vw; background-size: 100% auto, 100% auto, cover; }
 }
