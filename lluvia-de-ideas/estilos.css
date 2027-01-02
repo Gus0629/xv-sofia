@@ -248,3 +248,18 @@ footer .ramo { margin-bottom: 26px; }
 @media not all and (min-width: 760px) and (min-aspect-ratio: 1/1) {
   .apartado-texto { padding: 210px 24px 76px; background: linear-gradient(transparent, rgb(94 18 38 / .55) 38%, rgb(94 18 38 / .88) 68%, var(--vino) 96%); }
 }
+
+/* Espacios más cortos entre secciones */
+:root { --aire: 56px; }
+@media not all and (min-width: 760px) and (min-aspect-ratio: 1/1) { .apartado-texto { padding: 170px 24px 28px; } }
+.mensaje > img { margin-top: 26px; }
+.carta { padding: 34px 28px 40px; }
+.medallon { margin-bottom: 22px; }
+.familia { padding-block: 40px 22px; }
+.familia > div { padding: 60px 22px 34px; gap: 26px; }
+.ondas { margin-block: 0; }
+.banda { padding-block: 140px 150px; }
+.detalles .ramo { margin-block: 30px; }
+:root .confirmar { padding-top: 210px; }
+footer { padding-block: 48px 56px; }
+@media (min-width: 760px) { .mensaje > img { margin-block: 36px; } }
