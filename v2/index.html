@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XV años de Sofía Valeria</title>
+<meta name="claude:search" content="Invitación web de XV años en acuarela rosa, vino y marfil, con un sobre que se abre en video, fotos, cuenta regresiva, lugares y confirmación de asistencia.">
+<meta name="description" content="20 de febrero de 2027. Toca el sobre para abrir tu invitación.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#986b65">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gus0629.github.io/xv-sofia/v2/">
+<meta property="og:title" content="Mis XV años · Sofía Valeria">
+<meta property="og:description" content="Tienes una invitación. Toca para abrirla.">
+<meta property="og:image" content="https://gus0629.github.io/xv-sofia/compartir.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Great+Vibes&family=Jost:wght@400;500&family=Lora:wght@400;500&display=swap">
+<link rel="stylesheet" href="estilos.css?v=16v2">
+<noscript><style>#sobre { display: none; }</style></noscript>
+</head>
+<body>
+
+<button id="sobre" type="button" aria-label="Abrir la invitación de Sofía Valeria">
+  <span class="escena">
+    <picture>
+      <source media="(min-aspect-ratio: 1/1)" srcset="sobre-ancho.jpg?v=13">
+      <img src="sobre.jpg?v=12" alt="">
+    </picture>
+    <video id="video" playsinline preload="metadata" disablepictureinpicture></video>
+    <span class="aviso" id="aviso">Toca el sobre para abrir</span>
+  </span>
+</button>
+
+<main id="invitacion">
+  <header class="portada">
+    <span class="foto-fondo"></span>
+    <span class="flor ai"></span><span class="flor bd"></span>
+    <div class="titular">
+      <img class="monograma" src="img/monograma_sv.webp" width="420" height="467" alt="Monograma SV">
+      <p class="xv">Mis XV años</p>
+      <h1><span>Sofía</span> <span>Valeria</span></h1>
+      <p class="apellidos">Ramos Rodríguez</p>
+    </div>
+    <a class="desliza" href="#apartado">Desliza<i></i></a>
+  </header>
+
+  <section class="apartado" id="apartado">
+    <img src="img/foto-9933.webp" width="1200" height="1800" alt="Sofía Valeria reflejada en un ventanal">
+    <div class="apartado-texto aparece">
+      <h2>Save the Date</h2>
+      <p class="dia" id="dia-semana">Sábado</p>
+      <p class="numero" id="fecha">20 de febrero</p>
+      <p class="anio" id="anio">2027</p>
+    </div>
+  </section>
+
+  <section class="mensaje" id="mensaje-seccion">
+    <img src="img/foto-0165.webp" width="1200" height="1800" loading="lazy" alt="Sofía Valeria sentada, mirando a la cámara">
+    <p class="frase aparece" id="mensaje"></p>
+  </section>
+
+  <section class="familia"><div id="familia"></div></section>
+
+  <section id="cuenta" class="banda">
+    <span class="flor ad"></span><span class="flor bi"></span>
+    <h2 class="sr">Cuenta regresiva</h2>
+    <p class="banda-texto aparece">Faltan</p>
+    <div class="reloj aparece" id="reloj"></div>
+  </section>
+
+  <section class="franja">
+    <img src="img/foto-0345.webp" width="1600" height="1067" loading="lazy" alt="Sofía Valeria mirando a un lado">
+  </section>
+
+  <section class="itinerario">
+    <h2 class="aparece">Dónde y cuándo</h2>
+    <div class="linea" id="linea">
+      <span class="hilo" aria-hidden="true"><i id="hilo"></i></span>
+      <ol id="itinerario"></ol>
+    </div>
+  </section>
+
+  <section class="detalles">
+    <article class="aparece">
+      <h2>Código de vestimenta</h2>
+      <div id="vestimenta"></div>
+    </article>
+    <div class="ramo aparece"></div>
+    <article class="aparece">
+      <img src="img/icono_regalo.webp" alt="">
+      <h2>Mesa de regalos</h2>
+      <div id="regalos"></div>
+    </article>
+  </section>
+
+  <section class="galeria" id="galeria" hidden>
+    <h2 class="aparece">Galería</h2>
+    <div class="fotos" id="fotos" tabindex="0" aria-label="Fotos, desliza a los lados"></div>
+  </section>
+
+  <section class="confirmar" id="confirmar">
+    <span class="flor ai"></span>
+    <img class="sello aparece" src="img/sello_sv.webp" alt="">
+    <h2 class="aparece">Confirma tu asistencia</h2>
+    <div id="pase" class="aparece" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <div class="ramo aparece"></div>
+    <p class="firma">Sofía Valeria</p>
+    <p>Te espero con mucho cariño</p>
+  </footer>
+</main>
+
+<script src="datos.js?v=16"></script>
+<script src="invitacion.js?v=15"></script>
+</body>
+</html>
