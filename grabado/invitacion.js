@@ -19,8 +19,8 @@ scrollTo(0, 0);
 // La SV de la portada empieza justo encima de la SV con la que termina el video y de ahí se mueve a su lugar.
 // SV: centro y ancho de esas iniciales en el último cuadro; si se cambia un video, hay que volver a medirlas.
 const VIDEOS = {
-  vertical: { src: "apertura.mp4?v=12", ancho: 720, alto: 1280, sv: { x: 359.5, y: 463, ancho: 127 }, duracion: 2600, espera: .4 },
-  horizontal: { src: "apertura-ancha.mp4?v=14", ancho: 1920, alto: 1080, sv: { x: 960.2, y: 445.7, ancho: 215.6 }, duracion: 2000, espera: .32 },
+  vertical: { src: "apertura.mp4?v=20", ancho: 720, alto: 1280, sv: { x: 359.5, y: 463, ancho: 127 }, duracion: 2600, espera: .4 },
+  horizontal: { src: "apertura-ancha.mp4?v=20", ancho: 1920, alto: 1080, sv: { x: 960.2, y: 445.7, ancho: 215.6 }, duracion: 2000, espera: .32 },
 };
 const pantallaAncha = matchMedia("(min-aspect-ratio: 1/1)");   // la misma condición que usa la imagen del sobre
 let version;
